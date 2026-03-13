@@ -9,6 +9,8 @@ Focused on explainable systems, decision intelligence, and high-impact software.
 
 ### DecisionLens — Explainable Decision Intelligence
 
+![DecisionLens Demo](/demo-radar.png)
+
 DecisionLens is an explainable decision-support application that helps evaluate complex, high-stakes decisions involving competing priorities, constraints, and uncertainty.
 
 Unlike black-box AI systems, DecisionLens exposes the reasoning behind recommendations using transparent scoring, tradeoff analysis, and constraint validation.
