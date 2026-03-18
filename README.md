@@ -1,13 +1,13 @@
 # Jason Leggett
 
 Senior Software Engineer / Engineering Lead  
-Focused on explainable systems, decision intelligence, and high-impact software.
+Focused on explainable systems, distributed platforms, and high-impact software.
 
 ---
 
-## Featured Project
+# Featured Projects
 
-### DecisionLens — Explainable Decision Intelligence
+## DecisionLens — Explainable Decision Intelligence
 
 ![DecisionLens Demo](/demo-radar.png)
 
@@ -32,20 +32,43 @@ Key capabilities
 
 ---
 
-## Technologies
+## OptiMesh — Distributed Browser Compute Platform
 
-JavaScript  
-Explainable AI systems  
-Decision modeling  
-Chart.js  
-Accessibility-focused UI design  
+OptiMesh is an experimental distributed computing platform exploring how modern browsers can participate in **transparent, opt-in compute networks**.
+
+The project demonstrates a modular architecture combining **Flutter Web, Web Workers, WebAssembly, and AWS serverless infrastructure** to coordinate browser-based compute nodes.
+
+Rather than hidden background processing, OptiMesh is designed around **ethical participation, bounded workloads, and clear user visibility**.
+
+Repository  
+https://github.com/jleggett987/optimesh
+
+Key architecture concepts
+
+• Browser-based compute nodes  
+• Web Worker task execution  
+• WebAssembly compute modules  
+• Serverless task coordination (AWS)  
+• Transparent, opt-in participation model  
 
 ---
 
-## Areas of Interest
+# Technologies
+
+Flutter  
+Dart  
+JavaScript  
+WebAssembly  
+AWS Serverless  
+Explainable AI systems  
+Distributed system architecture  
+
+---
+
+# Areas of Interest
 
 Explainable AI  
 Decision intelligence  
+Distributed computing platforms  
 AI governance  
-Risk analysis  
 Human-centered system design
